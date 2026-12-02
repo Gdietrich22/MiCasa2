@@ -11466,6 +11466,7 @@
         "z": "9c63fd61.9908c",
         "name": "recover datos termo",
         "filename": "/home/pi/BackUpNodeRed/resguardo.txt",
+        "filenameType": "str",
         "format": "utf8",
         "chunk": false,
         "sendError": false,
@@ -11483,7 +11484,7 @@
         "type": "function",
         "z": "9c63fd61.9908c",
         "name": "val. in. termo",
-        "func": "// Teclas:\nglobal.set(\"incrementoBaño\", 0);\nglobal.set(\"minTeclas\", 30);\nglobal.set(\"maxTeclas\", 400);\nglobal.set(\"delayBuzzer\", 60); \n\nglobal.set(\"estBombaPileta\", 0);\nglobal.set(\"reflectorPatio\", 0);\nglobal.set(\"luzDeck\", 0);\nglobal.set(\"estLuzPileta\", 0);\nglobal.set(\"reflectorDeck\", 0);\n\nglobal.set(\"minRandomPileta\", 1);\nglobal.set(\"maxRandomPileta\", 255);\nglobal.set(\"delayIncrementosPileta\", 250);\n\n//Termo Solar y crepuscular\nglobal.set(\"valorDia\", 650); \nglobal.set(\"valorNoche\", 500);\nglobal.set(\"segundosMarchaBomba\", 90000);\n\nglobal.set(\"timerExtractorBano\", 2);// en Minutos\n\nvar dato = msg.payload;\ndato = dato.replace(\"[\", \"\");\ndato = dato.replace(\"]\", \"\");\ndato = dato.split(\",\");\n\nglobal.set(\"estLuzBano\", dato[0]);\nglobal.set(\"pwmLuzBano\", dato[1]);\nglobal.set(\"estLuzEspejo\", dato[2]);\nglobal.set(\"pwmLuzEspejo\", dato[3]);\n\nglobal.set(\"reflectorPatio\", dato[4]);\nglobal.set(\"luzDeck\", dato[5]);\nglobal.set(\"luzDeck\", dato[6]);\nglobal.set(\"estBombaPileta\", dato[7]);\nglobal.set(\"estLuzPileta\", dato[8]);\nglobal.set(\"modoLucesRGBPileta\", dato[9]);\nglobal.set(\"PiletaR\", dato[10]);\nglobal.set(\"PiletaG\", dato[11]);//11\nglobal.set(\"PiletaB\", dato[12]);//11\nglobal.set(\"modoBombaPileta\", dato[13]);//11\n\nglobal.set(\"estLuzPorche\", dato[14]);\nglobal.set(\"pwmPorche\", dato[15]);\nglobal.set(\"estLucesDicroicasPorche\", dato[16]);\nglobal.set(\"pwmDicroicasPorche\", dato[17]);\n\nglobal.set(\"pwmReflectorPergola\", dato[18]);\nglobal.set(\"pwmEscaleras\", dato[19]);\nglobal.set(\"pwmLucesPergola\", dato[20]);\nglobal.set(\"pwmLucesPasadaAuto\", dato[21]);\n\nglobal.set(\"bombaCascada\", dato[22]);\nglobal.set(\"modoLed1Cascada\", dato[23]);\nglobal.set(\"mitadCascadaG\", dato[24]);\nglobal.set(\"mitadCascadaR\", dato[25]);\nglobal.set(\"mitadCascadaB\", dato[26]);\nglobal.set(\"pwmPatioLuz\", dato[27]);\n//#0\nglobal.set(\"modoLed2Cascada\", dato[28]);\nglobal.set(\"piletaCascadaG\", dato[29]);\nglobal.set(\"piletaCascadaR\", dato[30]);\nglobal.set(\"piletaCascadaB\", dato[31]);\n\nglobal.set(\"modoLed3Cascada\", dato[32]);\nglobal.set(\"topeCascadaR\", dato[33]);\nglobal.set(\"topeCascadaG\", dato[34]);\nglobal.set(\"topeCascadaB\", dato[35]);\n\nglobal.set(\"dalayMinCascada\", dato[36]);\nglobal.set(\"delayMaxCascada\", dato[37]);\nglobal.set(\"minAutoCascada\", dato[38]);\nglobal.set(\"maxAutoCascada\", dato[39]);\n\nglobal.set(\"estIsla\", dato[40]);\nglobal.set(\"potIsla\", dato[41]);\nglobal.set(\"estCielorrazo\", dato[42]);\nglobal.set(\"potCielorrazo\", dato[43]);\n\nglobal.set(\"estIslaRGB\", dato[44]);\nglobal.set(\"IslaR\", dato[45]);\nglobal.set(\"IslaG\", dato[46]);\nglobal.set(\"IslaB\", dato[47]);\n\nglobal.set(\"autoBomba\", dato[48]);\nglobal.set(\"pedBomba\", dato[49]);\nglobal.set(\"autoLuzPatio\", dato[50]);\nglobal.set(\"LuzPatio\", dato[51]);\n\nglobal.set(\"modoRiegoFrente\", dato[52]);\nglobal.set(\"tiempoRiegoFrente\", dato[53]);\nglobal.set(\"modoRiegoPatio\", dato[54]);\nglobal.set(\"tiempoRiegoPatio\", dato[55]);\n\nglobal.set(\"modoLucesVentanas\", dato[56]);//modoLucesPilares\nglobal.set(\"modoLucesPilares\", dato[57]);\n\nglobal.set(\"modoBombaCascada\", dato[58]);\n\nglobal.set(\"pwmEsquinero\", dato[59]);\n\n",
+        "func": "// Teclas:\nglobal.set(\"incrementoBaño\", 0);\nglobal.set(\"minTeclas\", 30);\nglobal.set(\"maxTeclas\", 400);\nglobal.set(\"delayBuzzer\", 60); \n\nglobal.set(\"estBombaPileta\", 0);\nglobal.set(\"reflectorPatio\", 0);\nglobal.set(\"luzDeck\", 0);\nglobal.set(\"estLuzPileta\", 0);\nglobal.set(\"reflectorDeck\", 0);\n\nglobal.set(\"minRandomPileta\", 1);\nglobal.set(\"maxRandomPileta\", 255);\nglobal.set(\"delayIncrementosPileta\", 250);\n\n//Termo Solar y crepuscular\nglobal.set(\"valorDia\", 650); \nglobal.set(\"valorNoche\", 500);\nglobal.set(\"segundosMarchaBomba\", 90000);\n\nglobal.set(\"timerExtractorBano\", 2);// en Minutos\n\nvar dato = msg.payload;\ndato = dato.replace(\"[\", \"\");\ndato = dato.replace(\"]\", \"\");\ndato = dato.split(\",\");\n\nglobal.set(\"estLuzBano\", dato[0]);\nglobal.set(\"pwmLuzBano\", dato[1]);\nglobal.set(\"estLuzEspejo\", dato[2]);\nglobal.set(\"pwmLuzEspejo\", dato[3]);\n\nglobal.set(\"reflectorPatio\", dato[4]);\nglobal.set(\"luzDeck\", dato[5]);\nglobal.set(\"luzDeck\", dato[6]);\nglobal.set(\"estBombaPileta\", dato[7]);\nglobal.set(\"estLuzPileta\", dato[8]);\nglobal.set(\"modoLucesRGBPileta\", dato[9]);\nglobal.set(\"PiletaR\", dato[10]);\nglobal.set(\"PiletaG\", dato[11]);//11\nglobal.set(\"PiletaB\", dato[12]);//11\nglobal.set(\"modoBombaPileta\", dato[13]);//11\n\nglobal.set(\"estLuzPorche\", dato[14]);\nglobal.set(\"pwmPorche\", dato[15]);\nglobal.set(\"estLucesDicroicasPorche\", dato[16]);\nglobal.set(\"pwmDicroicasPorche\", dato[17]);\n\nglobal.set(\"pwmReflectorPergola\", dato[18]);\nglobal.set(\"pwmEscaleras\", dato[19]);\nglobal.set(\"pwmLucesPergola\", dato[20]);\nglobal.set(\"pwmLucesPasadaAuto\", dato[21]);\n\nglobal.set(\"bombaCascada\", dato[22]);\nglobal.set(\"modoLed1Cascada\", dato[23]);\nglobal.set(\"mitadCascadaG\", dato[24]);\nglobal.set(\"mitadCascadaR\", dato[25]);\nglobal.set(\"mitadCascadaB\", dato[26]);\nglobal.set(\"pwmPatioLuz\", dato[27]);\n//#0\nglobal.set(\"modoLed2Cascada\", dato[28]);\nglobal.set(\"piletaCascadaG\", dato[29]);\nglobal.set(\"piletaCascadaR\", dato[30]);\nglobal.set(\"piletaCascadaB\", dato[31]);\n\nglobal.set(\"modoLed3Cascada\", dato[32]);\nglobal.set(\"topeCascadaR\", dato[33]);\nglobal.set(\"topeCascadaG\", dato[34]);\nglobal.set(\"topeCascadaB\", dato[35]);\n\nglobal.set(\"dalayMinCascada\", dato[36]);\nglobal.set(\"delayMaxCascada\", dato[37]);\nglobal.set(\"minAutoCascada\", dato[38]);\nglobal.set(\"maxAutoCascada\", dato[39]);\n\nglobal.set(\"estIsla\", dato[40]);\nglobal.set(\"potIsla\", dato[41]);\nglobal.set(\"estCielorrazo\", dato[42]);\nglobal.set(\"potCielorrazo\", dato[43]);\n\nglobal.set(\"estIslaRGB\", dato[44]);\nglobal.set(\"IslaR\", dato[45]);\nglobal.set(\"IslaG\", dato[46]);\nglobal.set(\"IslaB\", dato[47]);\n\nglobal.set(\"autoBomba\", 1);\nglobal.set(\"pedBomba\", dato[49]);\nglobal.set(\"autoLuzPatio\", dato[50]);\nglobal.set(\"LuzPatio\", dato[51]);\n\nglobal.set(\"modoRiegoFrente\", dato[52]);\nglobal.set(\"tiempoRiegoFrente\", dato[53]);\nglobal.set(\"modoRiegoPatio\", dato[54]);\nglobal.set(\"tiempoRiegoPatio\", dato[55]);\n\nglobal.set(\"modoLucesVentanas\", dato[56]);//modoLucesPilares\nglobal.set(\"modoLucesPilares\", dato[57]);\n\nglobal.set(\"modoBombaCascada\", dato[58]);\n\nglobal.set(\"pwmEsquinero\", dato[59]);\n\n",
         "outputs": 1,
         "timeout": "",
         "noerr": 0,
@@ -12147,7 +12148,7 @@
         "type": "function",
         "z": "9c63fd61.9908c",
         "name": "",
-        "func": "\nvar dato = 15;\nvar hh = new Date().getHours();\nvar mm = new Date().getMinutes();\nvar tiempoMinimo = 120;\nvar enviar = 0;\n\n// ======================================================\n// CONFIGURACIÓN DOBLE PULSACIÓN\n// ======================================================\n\nvar tiempoEspera = 1500; // Milisegundos\n\nlet tiempoSegundos = Date.now() / 1000;\n\nlet tempMaxCajones = global.get(\"tempMaxCajones\");\nlet difTempCajones = global.get(\"difTempCajones\");\nlet tempCajones = global.get(\"tempCajones\");\nlet tempPil = global.get(\"tempPil\");\nlet AutoBombaPileta = global.get(\"AutoBombaPileta\");\nlet estBombaPileta = global.get(\"estBombaPileta\");\nlet tempRet = global.get(\"tempRet\");\nlet Dia = global.get(\"Dia\");\n\n// ======================================================\n// INICIALIZACIÓN DE VARIABLES\n// ======================================================\n\nif (tempMaxCajones === undefined || tempMaxCajones === null ||\n    Number.isNaN(tempMaxCajones))\n    global.set(\"tempMaxCajones\", 55);\n\nif (difTempCajones === undefined || difTempCajones === null ||\n    Number.isNaN(difTempCajones))\n    global.set(\"difTempCajones\", 4);\n\nif (AutoBombaPileta === undefined || AutoBombaPileta === null ||\n    Number.isNaN(AutoBombaPileta))\n    global.set(\"AutoBombaPileta\", 1);\n\nif (estBombaPileta === undefined || estBombaPileta === null ||\n    Number.isNaN(estBombaPileta))\n    global.set(\"estBombaPileta\", 0);\n\nif (Dia === undefined || Dia === null ||\n    Number.isNaN(Dia))\n    global.set(\"Dia\", 0);\n\n// Volver a leer variables corregidas\n\ntempMaxCajones = global.get(\"tempMaxCajones\");\ndifTempCajones = global.get(\"difTempCajones\");\ntempCajones = global.get(\"tempCajones\");\ntempPil = global.get(\"tempPil\");\nAutoBombaPileta = global.get(\"AutoBombaPileta\");\nestBombaPileta = global.get(\"estBombaPileta\");\ntempRet = global.get(\"tempRet\");\nDia = global.get(\"Dia\");\n\n// ======================================================\n// RECEPCIÓN DE PINES\n// ======================================================\n\nif (parseInt(msg.pin) === 80) {\n    global.set(\"estBombaPileta\", msg.payload);\n    estBombaPileta = msg.payload;\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 81) {\n    global.set(\"reflectorPatio\", msg.payload);\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 82) {\n    global.set(\"luzDeck\", msg.payload);\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 83) {\n    global.set(\"estLuzPileta\", msg.payload);\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 84) {\n    global.set(\"reflectorDeck\", msg.payload);\n    enviar = 1;\n}\n\n// ======================================================\n// CONTROL MANUAL / AUTOMÁTICO BOMBA\n// ======================================================\n\nif (parseInt(msg.pin) === 201) {\n\n    global.set(\"AutoBombaPileta\", msg.payload);\n\n    if (msg.payload == 0) {\n\n        global.set(\"estBombaPileta\", 0);\n\n        node.send([null, {\n            pin: 80,\n            payload: 0\n        }]);\n\n        enviar = 1;\n    }\n\n    global.set(\"estBombaPileta\", msg.payload);\n\n    node.send([null, {\n        pin: 80,\n        payload: global.get(\"estBombaPileta\")\n    }]);\n\n    enviar = 1;\n}\n\n// ======================================================\n// ESP LAVADERO - CONTROL POR PULSACIONES\n// ======================================================\n\nif (msg.topic == \"ESP/Lavadero/Envio\") {\n\n    if (\n        typeof msg.payload === \"string\" &&\n        msg.payload.substring(0, 6) != \"$riego\"\n    ) {\n\n        var dato2 = msg.payload.split(\"#\");\n        var senal = Number(dato2[3]);\n\n        if (\n            dato2[3] !== undefined &&\n            dato2[3] !== \"\" &&\n            (senal === 0 || senal === 1)\n        ) {\n\n            var ultimaSenal = context.get(\"ultimaSenalPatio\");\n\n            // Primera lectura: establecer referencia\n            if (ultimaSenal === undefined ||\n                ultimaSenal === null) {\n\n                context.set(\"ultimaSenalPatio\", senal);\n\n            } else if (senal !== ultimaSenal) {\n\n                // Cambio detectado = pulsación\n                context.set(\"ultimaSenalPatio\", senal);\n\n                var ahora = Date.now();\n                var primerCambio =\n                    context.get(\"primerCambioPatio\");\n\n                var estadoPatio =\n                    Number(global.get(\"reflectorPatio\")) || 0;\n\n                var estadoDeck =\n                    Number(global.get(\"reflectorDeck\")) || 0;\n\n                // ======================================\n                // SEGUNDA PULSACIÓN DENTRO DEL TIEMPO\n                // ======================================\n\n                if (\n                    primerCambio != null &&\n                    ahora - primerCambio <= tiempoEspera\n                ) {\n\n                    // Mantener Patio\n                    // Sincronizar Deck con Patio\n\n                    estadoDeck = estadoPatio;\n\n                    global.set(\"reflectorDeck\", estadoDeck);\n\n                    node.send([null, {\n                        pin: 84,\n                        payload: estadoDeck\n                    }]);\n\n                    // Reiniciar secuencia\n                    context.set(\"primerCambioPatio\", null);\n\n                    enviar = 1;\n\n                } else {\n\n                    // ==================================\n                    // PRIMERA PULSACIÓN\n                    // ==================================\n\n                    // Invertir Patio\n                    estadoPatio = estadoPatio === 1 ? 0 : 1;\n\n                    global.set(\"reflectorPatio\", estadoPatio);\n\n                    node.send([null, {\n                        pin: 81,\n                        payload: estadoPatio\n                    }]);\n\n                    // Si Patio se apaga, apagar Deck\n                    if (estadoPatio === 0) {\n\n                        estadoDeck = 0;\n                        global.set(\"reflectorDeck\", 0);\n\n                        node.send([null, {\n                            pin: 84,\n                            payload: 0\n                        }]);\n                    }\n\n                    // Iniciar ventana de doble pulsación\n                    context.set(\"primerCambioPatio\", ahora);\n\n                    enviar = 1;\n                }\n            }\n        }\n    }\n}\n\n// ======================================================\n// ESP PILETA - RECEPCIÓN DE DATOS\n// ======================================================\n\nif (msg.topic == \"ESP/Pileta/Envio\") {\n\n    dato = msg.payload.split(\"#\");\n\n    if (dato[0] == \"temp\") {\n\n        global.set(\n            \"tempCajones\",\n            parseFloat(dato[1]).toFixed(1)\n        );\n\n        global.set(\n            \"tempPil\",\n            parseFloat(dato[3]).toFixed(1)\n        );\n\n        global.set(\n            \"tempRet\",\n            parseFloat(dato[2]).toFixed(1)\n        );\n\n        tempCajones = global.get(\"tempCajones\");\n        tempPil = global.get(\"tempPil\");\n        tempRet = global.get(\"tempRet\");\n\n        let diferenciaTemp =\n            (tempRet - tempPil).toFixed(1);\n\n        msg.payload =\n            \"Caj:\" + global.get(\"tempCajones\") +\n            \"ºC     Pil:\" + global.get(\"tempPil\") +\n            \"ºC      Ret:\" + global.get(\"tempRet\") + \"ºC\";\n\n        msg = {\n            pin: 110,\n            payload: msg.payload\n        };\n\n        node.send([null, msg]);\n\n        msg.payload =\n            \"Ext:  \" + global.get(\"tempExterior\") +\n            \"ºC       Termo:  \" +\n            global.get(\"tempTermoFin\") + \"ºC\";\n\n        msg = {\n            pin: 111,\n            payload: msg.payload\n        };\n\n        node.send([null, msg]);\n\n        // ==============================================\n        // CONTROL DE BOMBA\n        // ==============================================\n\n        if (Dia == 0) {\n\n            estBombaPileta = 0;\n\n        } else {\n\n            // BOMBA APAGADA - EVALUAR ENCENDIDO\n\n            if (\n                estBombaPileta == 0 &&\n                global.get(\"AutoBombaPileta\") == 1\n            ) {\n\n                if (tempMaxCajones < tempCajones) {\n\n                    estBombaPileta = 1;\n\n                    global.set(\n                        \"tiempoBombaSi\",\n                        tiempoSegundos\n                    );\n\n                    let tiempo = Math.floor(\n                        tiempoSegundos -\n                        global.get(\"tiempoBombaNo\")\n                    );\n\n                    let minutos = Math.floor(tiempo / 60);\n                    let segundos = tiempo % 60;\n\n                    let tiempoMMSS =\n                        String(minutos).padStart(2, \"0\") +\n                        \":\" +\n                        String(segundos).padStart(2, \"0\");\n\n                    let mensaje =\n                        hh + \":\" + mm +\n                        \"  Prendo auto bomba pileta, tipo parada: \" +\n                        tiempoMMSS + \"\\n\";\n\n                    mensaje +=\n                        \"Caj:\" + global.get(\"tempCajones\") +\n                        \"ºC  Pil:\" + global.get(\"tempPil\") +\n                        \"ºC   Ret:\" + global.get(\"tempRet\") +\n                        \"ºC\\n\";\n\n                    msg = {\n                        topic: \"terminalBlynk\",\n                        payload: mensaje\n                    };\n\n                    node.send([msg, null]);\n\n                    enviar = 1;\n                }\n            }\n\n            // BOMBA ENCENDIDA - EVALUAR APAGADO\n\n            else if (\n                estBombaPileta == 1 &&\n                global.get(\"AutoBombaPileta\") == 1\n            ) {\n\n                let tiempo =\n                    global.get(\"tiempoBombaSi\") +\n                    tiempoMinimo;\n\n                if (\n                    diferenciaTemp < difTempCajones &&\n                    tiempoSegundos > tiempo\n                ) {\n\n                    estBombaPileta = 0;\n\n                    global.set(\n                        \"tiempoBombaNo\",\n                        tiempoSegundos\n                    );\n\n                    let tiempo = Math.floor(\n                        tiempoSegundos -\n                        global.get(\"tiempoBombaSi\")\n                    );\n\n                    let minutos = Math.floor(tiempo / 60);\n                    let segundos = tiempo % 60;\n\n                    let tiempoMMSS =\n                        String(minutos).padStart(2, \"0\") +\n                        \":\" +\n                        String(segundos).padStart(2, \"0\");\n\n                    let mensaje =\n                        hh + \":\" + mm +\n                        \"  Apago auto bomba pileta, tipo marcha: \" +\n                        tiempoMMSS + \"\\n\";\n\n                    mensaje +=\n                        \"Caj:\" + global.get(\"tempCajones\") +\n                        \"ºC  Pil:\" + global.get(\"tempPil\") +\n                        \"ºC   Ret:\" + global.get(\"tempRet\") +\n                        \"ºC   Dif:\" + diferenciaTemp +\n                        \"ºC\\n\\n\";\n\n                    msg = {\n                        topic: \"terminalBlynk\",\n                        payload: mensaje\n                    };\n\n                    node.send([msg, null]);\n\n                    enviar = 1;\n                }\n            }\n        }\n\n    } else {\n\n        // ==============================================\n        // RECEPCIÓN DE ESTADOS DESDE ESP PILETA\n        // ==============================================\n\n        global.set(\"reflectorPatio\", dato[0]);\n        global.set(\"luzDeck\", dato[1]);\n        global.set(\"reflectorDeck\", dato[2]);\n        global.set(\"estLuzPileta\", dato[3]);\n        global.set(\"estBombaPileta\", parseInt(dato[4]));\n\n        node.send([null, {\n            pin: 80,\n            payload: global.get(\"estBombaPileta\")\n        }]);\n\n        node.send([null, {\n            pin: 81,\n            payload: global.get(\"reflectorPatio\")\n        }]);\n\n        node.send([null, {\n            pin: 82,\n            payload: global.get(\"luzDeck\")\n        }]);\n\n        node.send([null, {\n            pin: 83,\n            payload: global.get(\"estLuzPileta\")\n        }]);\n\n        node.send([null, {\n            pin: 84,\n            payload: global.get(\"reflectorDeck\")\n        }]);\n\n        return null;\n    }\n}\n\n// ======================================================\n// ENVÍO DE ESTADOS AL ESP PILETA\n// ======================================================\n\nif (enviar == 1) {\n\n    global.set(\"estBombaPileta\", estBombaPileta);\n\n    msg = {\n        pin: 80,\n        payload: global.get(\"estBombaPileta\")\n    };\n\n    node.send([null, msg]);\n\n    dato = global.get(\"reflectorPatio\") + \"#\";\n    dato += global.get(\"luzDeck\") + \"#\";\n    dato += global.get(\"reflectorDeck\") + \"#\";\n    dato += global.get(\"estBombaPileta\") + \"#\";\n    dato += global.get(\"estLuzPileta\") + \"#\";\n    dato += global.get(\"modoLucesRGBPileta\") + \"#\";\n    dato += global.get(\"PiletaR\") + \"#\";\n    dato += global.get(\"PiletaG\") + \"#\";\n    dato += global.get(\"PiletaB\") + \"#\";\n    dato += global.get(\"delayIncrementosPileta\") + \"#\";\n    dato += global.get(\"minRandomPileta\") + \"#\";\n    dato += global.get(\"maxRandomPileta\") + \"#\";\n\n    dato += \"30#400\";\n\n    msg = {\n        topic: \"ESP/Pileta/Recibo\",\n        payload: dato\n    };\n\n    node.send([msg, null]);\n}\n\nreturn null;\n",
+        "func": "var dato = 15;\nvar hh = new Date().getHours();\nvar mm = new Date().getMinutes();\nvar tiempoMinimo = 120;\nvar enviar = 0;\n\n// ======================================================\n// CONFIGURACIÓN DOBLE PULSACIÓN\n// ======================================================\n\nvar tiempoEspera = 1500; // Milisegundos\n\nlet tiempoSegundos = Date.now() / 1000;\n\nlet tempMaxCajones = global.get(\"tempMaxCajones\");\nlet difTempCajones = global.get(\"difTempCajones\");\nlet tempCajones = global.get(\"tempCajones\");\nlet tempPil = global.get(\"tempPil\");\nlet AutoBombaPileta = global.get(\"AutoBombaPileta\");\nlet estBombaPileta = global.get(\"estBombaPileta\");\nlet tempRet = global.get(\"tempRet\");\nlet Dia = global.get(\"Dia\");\n\n// ======================================================\n// INICIALIZACIÓN DE VARIABLES\n// ======================================================\n\nif (tempMaxCajones === undefined || tempMaxCajones === null ||\n    Number.isNaN(tempMaxCajones))\n    global.set(\"tempMaxCajones\", 55);\n\nif (difTempCajones === undefined || difTempCajones === null ||\n    Number.isNaN(difTempCajones))\n    global.set(\"difTempCajones\", 4);\n\nif (AutoBombaPileta === undefined || AutoBombaPileta === null ||\n    Number.isNaN(AutoBombaPileta))\n    global.set(\"AutoBombaPileta\", 1);\n\nif (estBombaPileta === undefined || estBombaPileta === null ||\n    Number.isNaN(estBombaPileta))\n    global.set(\"estBombaPileta\", 0);\n\nif (Dia === undefined || Dia === null ||\n    Number.isNaN(Dia))\n    global.set(\"Dia\", 0);\n\n// Volver a leer variables corregidas\n\ntempMaxCajones = global.get(\"tempMaxCajones\");\ndifTempCajones = global.get(\"difTempCajones\");\ntempCajones = global.get(\"tempCajones\");\ntempPil = global.get(\"tempPil\");\nAutoBombaPileta = global.get(\"AutoBombaPileta\");\nestBombaPileta = global.get(\"estBombaPileta\");\ntempRet = global.get(\"tempRet\");\nDia = global.get(\"Dia\");\n\n// ======================================================\n// MAXIMA DIARIA TEMPERATURA PILETA (salida 3)\n// ======================================================\n\nfunction fechaHoyPileta() {\n    var d = new Date();\n    return String(d.getDate()).padStart(2, \"0\") + \"/\" +\n        String(d.getMonth() + 1).padStart(2, \"0\") + \"/\" +\n        d.getFullYear();\n}\n\n// A partir de las 23:00 (o si quedo pendiente un dia anterior)\n// envia la linea por la salida 3 y reinicia la maxima\nfunction guardarMaxPileta() {\n\n    var max = global.get(\"tempPilMaxDia\");\n    var fecha = global.get(\"tempPilMaxFecha\");\n\n    if (max === undefined || max === null || !fecha) return;\n\n    if (hh >= 23 || fecha !== fechaHoyPileta()) {\n\n        node.send([null, null, {\n            topic: \"maxTempPileta\",\n            payload: fecha + \" temp maxima pileta: \" +\n                Number(max).toFixed(1)\n        }]);\n\n        context.set(\"maxPilGuardado\", fecha);\n        global.set(\"tempPilMaxDia\", null);\n        global.set(\"tempPilMaxFecha\", null);\n    }\n}\n\n// Detecta el apagado de la bomba (1 -> 0) y actualiza la maxima del dia\nfunction revisarApagadoBomba() {\n\n    var bombaAhora = Number(global.get(\"estBombaPileta\")) || 0;\n    var bombaAntes = context.get(\"bombaAntesMax\");\n\n    context.set(\"bombaAntesMax\", bombaAhora);\n\n    if (bombaAntes !== 1 || bombaAhora !== 0) return;\n\n    var hoy = fechaHoyPileta();\n\n    // Si la linea de hoy ya se grabo, no abrir otro registro\n    if (context.get(\"maxPilGuardado\") === hoy) return;\n\n    var t = Number(global.get(\"tempPil\"));\n    if (Number.isNaN(t)) return;\n\n    var max = global.get(\"tempPilMaxDia\");\n\n    if (max === undefined || max === null || t > Number(max)) {\n        global.set(\"tempPilMaxDia\", t);\n        global.set(\"tempPilMaxFecha\", hoy);\n    }\n}\n\nguardarMaxPileta();\nrevisarApagadoBomba();\n\n// ======================================================\n// RECEPCIÓN DE PINES\n// ======================================================\n\nif (parseInt(msg.pin) === 80) {\n    global.set(\"estBombaPileta\", msg.payload);\n    estBombaPileta = msg.payload;\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 81) {\n    global.set(\"reflectorPatio\", msg.payload);\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 82) {\n    global.set(\"luzDeck\", msg.payload);\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 83) {\n    global.set(\"estLuzPileta\", msg.payload);\n    enviar = 1;\n}\n\nif (parseInt(msg.pin) === 84) {\n    global.set(\"reflectorDeck\", msg.payload);\n    enviar = 1;\n}\n\n// ======================================================\n// CONTROL MANUAL / AUTOMÁTICO BOMBA\n// ======================================================\n\nif (parseInt(msg.pin) === 201) {\n\n    global.set(\"AutoBombaPileta\", msg.payload);\n\n    if (msg.payload == 0) {\n\n        global.set(\"estBombaPileta\", 0);\n\n        node.send([null, {\n            pin: 80,\n            payload: 0\n        }]);\n\n        enviar = 1;\n    }\n\n    global.set(\"estBombaPileta\", msg.payload);\n\n    node.send([null, {\n        pin: 80,\n        payload: global.get(\"estBombaPileta\")\n    }]);\n\n    enviar = 1;\n}\n\n// ======================================================\n// ESP LAVADERO - CONTROL POR PULSACIONES\n// ======================================================\n\nif (msg.topic == \"ESP/Lavadero/Envio\") {\n\n    if (\n        typeof msg.payload === \"string\" &&\n        msg.payload.substring(0, 6) != \"$riego\"\n    ) {\n\n        var dato2 = msg.payload.split(\"#\");\n        var senal = Number(dato2[3]);\n\n        if (\n            dato2[3] !== undefined &&\n            dato2[3] !== \"\" &&\n            (senal === 0 || senal === 1)\n        ) {\n\n            var ultimaSenal = context.get(\"ultimaSenalPatio\");\n\n            // Primera lectura: establecer referencia\n            if (ultimaSenal === undefined ||\n                ultimaSenal === null) {\n\n                context.set(\"ultimaSenalPatio\", senal);\n\n            } else if (senal !== ultimaSenal) {\n\n                // Cambio detectado = pulsación\n                context.set(\"ultimaSenalPatio\", senal);\n\n                var ahora = Date.now();\n                var primerCambio =\n                    context.get(\"primerCambioPatio\");\n\n                var estadoPatio =\n                    Number(global.get(\"reflectorPatio\")) || 0;\n\n                var estadoDeck =\n                    Number(global.get(\"reflectorDeck\")) || 0;\n\n                // ======================================\n                // SEGUNDA PULSACIÓN DENTRO DEL TIEMPO\n                // ======================================\n\n                if (\n                    primerCambio != null &&\n                    ahora - primerCambio <= tiempoEspera\n                ) {\n\n                    // Mantener Patio\n                    // Sincronizar Deck con Patio\n\n                    estadoDeck = estadoPatio;\n\n                    global.set(\"reflectorDeck\", estadoDeck);\n\n                    node.send([null, {\n                        pin: 84,\n                        payload: estadoDeck\n                    }]);\n\n                    // Reiniciar secuencia\n                    context.set(\"primerCambioPatio\", null);\n\n                    enviar = 1;\n\n                } else {\n\n                    // ==================================\n                    // PRIMERA PULSACIÓN\n                    // ==================================\n\n                    // Invertir Patio\n                    estadoPatio = estadoPatio === 1 ? 0 : 1;\n\n                    global.set(\"reflectorPatio\", estadoPatio);\n\n                    node.send([null, {\n                        pin: 81,\n                        payload: estadoPatio\n                    }]);\n\n                    // Si Patio se apaga, apagar Deck\n                    if (estadoPatio === 0) {\n\n                        estadoDeck = 0;\n                        global.set(\"reflectorDeck\", 0);\n\n                        node.send([null, {\n                            pin: 84,\n                            payload: 0\n                        }]);\n                    }\n\n                    // Iniciar ventana de doble pulsación\n                    context.set(\"primerCambioPatio\", ahora);\n\n                    enviar = 1;\n                }\n            }\n        }\n    }\n}\n\n// ======================================================\n// ESP PILETA - RECEPCIÓN DE DATOS\n// ======================================================\n\nif (msg.topic == \"ESP/Pileta/Envio\") {\n\n    dato = msg.payload.split(\"#\");\n\n    if (dato[0] == \"temp\") {\n\n        global.set(\n            \"tempCajones\",\n            parseFloat(dato[1]).toFixed(1)\n        );\n\n        global.set(\n            \"tempPil\",\n            parseFloat(dato[3]).toFixed(1)\n        );\n\n        global.set(\n            \"tempRet\",\n            parseFloat(dato[2]).toFixed(1)\n        );\n\n        tempCajones = global.get(\"tempCajones\");\n        tempPil = global.get(\"tempPil\");\n        tempRet = global.get(\"tempRet\");\n\n        let diferenciaTemp =\n            (tempRet - tempPil).toFixed(1);\n\n        msg.payload =\n            \"Caj:\" + global.get(\"tempCajones\") +\n            \"ºC     Pil:\" + global.get(\"tempPil\") +\n            \"ºC      Ret:\" + global.get(\"tempRet\") + \"ºC\";\n\n        msg = {\n            pin: 110,\n            payload: msg.payload\n        };\n\n        node.send([null, msg]);\n\n        msg.payload =\n            \"Ext:  \" + global.get(\"tempExterior\") +\n            \"ºC       Termo:  \" +\n            global.get(\"tempTermoFin\") + \"ºC\";\n\n        msg = {\n            pin: 111,\n            payload: msg.payload\n        };\n\n        node.send([null, msg]);\n\n        // ==============================================\n        // CONTROL DE BOMBA\n        // ==============================================\n\n        if (Dia == 0) {\n\n            estBombaPileta = 0;\n\n        } else {\n\n            // BOMBA APAGADA - EVALUAR ENCENDIDO\n\n            if (\n                estBombaPileta == 0 &&\n                global.get(\"AutoBombaPileta\") == 1\n            ) {\n\n                if (tempMaxCajones < tempCajones) {\n\n                    estBombaPileta = 1;\n\n                    global.set(\n                        \"tiempoBombaSi\",\n                        tiempoSegundos\n                    );\n\n                    let tiempo = Math.floor(\n                        tiempoSegundos -\n                        global.get(\"tiempoBombaNo\")\n                    );\n\n                    let minutos = Math.floor(tiempo / 60);\n                    let segundos = tiempo % 60;\n\n                    let tiempoMMSS =\n                        String(minutos).padStart(2, \"0\") +\n                        \":\" +\n                        String(segundos).padStart(2, \"0\");\n\n                    let mensaje =\n                        hh + \":\" + mm +\n                        \"  Prendo auto bomba pileta, tipo parada: \" +\n                        tiempoMMSS + \"\\n\";\n\n                    mensaje +=\n                        \"Caj:\" + global.get(\"tempCajones\") +\n                        \"ºC  Pil:\" + global.get(\"tempPil\") +\n                        \"ºC   Ret:\" + global.get(\"tempRet\") +\n                        \"ºC\\n\";\n\n                    msg = {\n                        topic: \"terminalBlynk\",\n                        payload: mensaje\n                    };\n\n                    node.send([msg, null]);\n\n                    enviar = 1;\n                }\n            }\n\n            // BOMBA ENCENDIDA - EVALUAR APAGADO\n\n            else if (\n                estBombaPileta == 1 &&\n                global.get(\"AutoBombaPileta\") == 1\n            ) {\n\n                let tiempo =\n                    global.get(\"tiempoBombaSi\") +\n                    tiempoMinimo;\n\n                if (\n                    diferenciaTemp < difTempCajones &&\n                    tiempoSegundos > tiempo\n                ) {\n\n                    estBombaPileta = 0;\n\n                    global.set(\n                        \"tiempoBombaNo\",\n                        tiempoSegundos\n                    );\n\n                    let tiempo = Math.floor(\n                        tiempoSegundos -\n                        global.get(\"tiempoBombaSi\")\n                    );\n\n                    let minutos = Math.floor(tiempo / 60);\n                    let segundos = tiempo % 60;\n\n                    let tiempoMMSS =\n                        String(minutos).padStart(2, \"0\") +\n                        \":\" +\n                        String(segundos).padStart(2, \"0\");\n\n                    let mensaje =\n                        hh + \":\" + mm +\n                        \"  Apago auto bomba pileta, tipo marcha: \" +\n                        tiempoMMSS + \"\\n\";\n\n                    mensaje +=\n                        \"Caj:\" + global.get(\"tempCajones\") +\n                        \"ºC  Pil:\" + global.get(\"tempPil\") +\n                        \"ºC   Ret:\" + global.get(\"tempRet\") +\n                        \"ºC   Dif:\" + diferenciaTemp +\n                        \"ºC\\n\\n\";\n\n                    msg = {\n                        topic: \"terminalBlynk\",\n                        payload: mensaje\n                    };\n\n                    node.send([msg, null]);\n\n                    enviar = 1;\n                }\n            }\n        }\n\n    } else {\n\n        // ==============================================\n        // RECEPCIÓN DE ESTADOS DESDE ESP PILETA\n        // ==============================================\n\n        global.set(\"reflectorPatio\", dato[0]);\n        global.set(\"luzDeck\", dato[1]);\n        global.set(\"reflectorDeck\", dato[2]);\n        global.set(\"estLuzPileta\", dato[3]);\n        global.set(\"estBombaPileta\", parseInt(dato[4]));\n\n        node.send([null, {\n            pin: 80,\n            payload: global.get(\"estBombaPileta\")\n        }]);\n\n        node.send([null, {\n            pin: 81,\n            payload: global.get(\"reflectorPatio\")\n        }]);\n\n        node.send([null, {\n            pin: 82,\n            payload: global.get(\"luzDeck\")\n        }]);\n\n        node.send([null, {\n            pin: 83,\n            payload: global.get(\"estLuzPileta\")\n        }]);\n\n        node.send([null, {\n            pin: 84,\n            payload: global.get(\"reflectorDeck\")\n        }]);\n\n        revisarApagadoBomba();\n\n        return null;\n    }\n}\n\n// ======================================================\n// ENVÍO DE ESTADOS AL ESP PILETA\n// ======================================================\n\nif (enviar == 1) {\n\n    global.set(\"estBombaPileta\", estBombaPileta);\n\n    msg = {\n        pin: 80,\n        payload: global.get(\"estBombaPileta\")\n    };\n\n    node.send([null, msg]);\n\n    dato = global.get(\"reflectorPatio\") + \"#\";\n    dato += global.get(\"luzDeck\") + \"#\";\n    dato += global.get(\"reflectorDeck\") + \"#\";\n    dato += global.get(\"estBombaPileta\") + \"#\";\n    dato += global.get(\"estLuzPileta\") + \"#\";\n    dato += global.get(\"modoLucesRGBPileta\") + \"#\";\n    dato += global.get(\"PiletaR\") + \"#\";\n    dato += global.get(\"PiletaG\") + \"#\";\n    dato += global.get(\"PiletaB\") + \"#\";\n    dato += global.get(\"delayIncrementosPileta\") + \"#\";\n    dato += global.get(\"minRandomPileta\") + \"#\";\n    dato += global.get(\"maxRandomPileta\") + \"#\";\n\n    dato += \"30#400\";\n\n    msg = {\n        topic: \"ESP/Pileta/Recibo\",\n        payload: dato\n    };\n\n    node.send([msg, null]);\n}\n\nrevisarApagadoBomba();\n\nreturn null;\n",
         "outputs": 3,
         "timeout": "",
         "noerr": 0,
@@ -12165,7 +12166,10 @@
                 "87898891.bde368",
                 "1cbefd76e752805b"
             ],
-            []
+            [
+                "82021a78518a9415",
+                "9ce2724ef6dbb370"
+            ]
         ]
     },
     {
@@ -12308,7 +12312,7 @@
         "type": "debug",
         "z": "9c63fd61.9908c",
         "name": "",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
@@ -14269,17 +14273,19 @@
         "type": "function",
         "z": "9c63fd61.9908c",
         "name": "function 7",
-        "func": "\nreturn msg;",
+        "func": "msg.payload = global.get(\"tempPilMaxDia\");\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 3180,
-        "y": 400,
+        "x": 2940,
+        "y": 480,
         "wires": [
-            []
+            [
+                "51018edf5ab0e819"
+            ]
         ]
     },
     {
@@ -14294,8 +14300,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 3200,
-        "y": 500,
+        "x": 3160,
+        "y": 160,
         "wires": []
     },
     {
@@ -14344,6 +14350,243 @@
         "wires": [
             [
                 "c0d014d5.a92f68"
+            ]
+        ]
+    },
+    {
+        "id": "82021a78518a9415",
+        "type": "file",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "filename": "/home/gaston/Documents/tempPileta",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 2890,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2318dccd1f42980c",
+        "type": "inject",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 2560,
+        "y": 40,
+        "wires": [
+            [
+                "82021a78518a9415"
+            ]
+        ]
+    },
+    {
+        "id": "c5d8216afb159fa6",
+        "type": "file in",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "filename": "/home/gaston/Documents/tempPileta",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 3090,
+        "y": 60,
+        "wires": [
+            [
+                "b967d77123352cdc",
+                "5e059925349296b5"
+            ]
+        ]
+    },
+    {
+        "id": "0dcb7f3560037c0f",
+        "type": "file",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "filename": "/home/gaston/Documents/tempPileta",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "delete",
+        "encoding": "none",
+        "x": 3010,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c725dc02acf312d4",
+        "type": "inject",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 2860,
+        "y": 160,
+        "wires": [
+            [
+                "0dcb7f3560037c0f"
+            ]
+        ]
+    },
+    {
+        "id": "b3253ee31f5bba8c",
+        "type": "inject",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 2760,
+        "y": 80,
+        "wires": [
+            [
+                "c5d8216afb159fa6"
+            ]
+        ]
+    },
+    {
+        "id": "9ce2724ef6dbb370",
+        "type": "debug",
+        "z": "9c63fd61.9908c",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2940,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "18c48fe8a448fdf4",
+        "type": "inject",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 2780,
+        "y": 480,
+        "wires": [
+            [
+                "62c13dfef7fc38c2"
+            ]
+        ]
+    },
+    {
+        "id": "51018edf5ab0e819",
+        "type": "debug",
+        "z": "9c63fd61.9908c",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3140,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "5e059925349296b5",
+        "type": "mqtt out",
+        "z": "9c63fd61.9908c",
+        "name": "",
+        "topic": "terminalBlynk",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "15d926b1.b6d9d9",
+        "x": 3360,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "3766913ce962ac15",
+        "type": "blynk-ws-in-write",
+        "z": "9c63fd61.9908c",
+        "name": "Automatico bomba pileta",
+        "pin": "102",
+        "pin_all": 0,
+        "client": "2c18e412.5f5cbc",
+        "x": 3170,
+        "y": 300,
+        "wires": [
+            [
+                "c5d8216afb159fa6"
             ]
         ]
     },
